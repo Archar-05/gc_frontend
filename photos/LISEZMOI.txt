@@ -1,0 +1,2 @@
+Deposez ici scene-1.jpg (salon), scene-2.jpg (cuisine), scene-3.jpg (chambre), scene-4.jpg (bureau).
+Format conseille : 2000 x 1300 pixels, sujet au centre.

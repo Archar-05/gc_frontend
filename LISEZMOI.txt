@@ -1,0 +1,3 @@
+Ouvrir index.html dans un navigateur.
+Maquette de proposition, site non officiel. Les formulaires n'envoient rien.
+Les photos sont chargées depuis le site actuel (connexion requise) ; sinon des visuels dessinés les remplacent.
